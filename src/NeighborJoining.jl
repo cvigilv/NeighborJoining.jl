@@ -106,6 +106,10 @@ include("FastNeighborJoining.jl")
 using .FastNeighborJoining: fastNJ
 export fastNJ
 
+include("BioNeighborJoining.jl")
+using .BioNeighborJoining: bioNJ
+export bioNJ
+
 include("newickstring.jl")
 export newickstring
 

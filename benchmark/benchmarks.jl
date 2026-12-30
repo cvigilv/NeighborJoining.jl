@@ -22,9 +22,11 @@ end
 const SUITE = BenchmarkGroup()
 SUITE["RegularNeighborJoining"] = BenchmarkGroup(["RNJ", "RegularNeighborJoining", "ExactAlgorithm"])
 SUITE["FastNeighborJoining"] = BenchmarkGroup(["FNJ", "FastNeighborJoining", "InexactAlgorithm"])
+SUITE["BioNeighborJoining"] = BenchmarkGroup(["BNJ", "BioNeighborJoining", "ExactAlgorithm"])
 
 for i in 2 .^ (2:10)
     n, labels, Dij = load_phylip_matrix("benchmark/benchmarkdata/dist_mtx_$i.txt")
     SUITE["RegularNeighborJoining"]["regNJ_size$i"] = @benchmarkable regNJ($Dij)
     SUITE["FastNeighborJoining"]["fastNJ_size$i"] = @benchmarkable fastNJ($Dij)
+    SUITE["BioNeighborJoining"]["bioNJ_size$i"] = @benchmarkable bioNJ($Dij)
 end

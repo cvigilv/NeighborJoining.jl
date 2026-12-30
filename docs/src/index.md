@@ -10,6 +10,7 @@ This package contains algorithms for [neighbor joining](https://en.wikipedia.org
 
 ### What is currently implemented?
 * regular Neighborjoining `regNJ()`: Saitou, N. & Nei, M. The neighbor-joining method: a new method for reconstructing phylogenetic trees. Molecular Biology and Evolution 4, 406-425 (1987).
+* BioNJ `bioNJ()`: Gascuel, O. BIONJ: an improved version of the NJ algorithm based on a simple model of sequence data. Molecular Biology and Evolution 14, 685–695 (1997).
 * fast NeighborJoining `fastNJ()`: Li, J. F. A fast neighbor joining method. Genet Mol Res 14, 8733–8743 (2015).
     * This is an estimation algorithm and uses heuristics. Thus, it will not always find the exact additive tree, but it should be close 
 
